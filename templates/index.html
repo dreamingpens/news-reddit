@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>News Opinion Tracker</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="bg-light">
+    <div class="container mt-5">
+        <div class="row justify-content-center">
+            <div class="col-md-8">
+                <div class="card shadow">
+                    <div class="card-body">
+                        <h1 class="card-title text-center mb-4">News Opinion Tracker</h1>
+                        <p class="text-muted text-center">Enter a news URL to see what people are saying on Reddit</p>
+                        
+                        <form action="/news" method="post" class="mt-4">
+                            <div class="mb-3">
+                                <label for="url" class="form-label">News URL</label>
+                                <input type="url" class="form-control" id="url" name="url" 
+                                       value="https://edition.cnn.com/2025/08/02/africa/trumps-tariffs-africa-and-china-intl" 
+                                       placeholder="Enter a news URL" required>
+                            </div>
+                            <div class="d-grid">
+                                <button type="submit" class="btn btn-primary">Analyze News</button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
